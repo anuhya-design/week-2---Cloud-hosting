@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly guide to object storage, cloud hosting, and secure file sharing.">
+  <title>Cloud Storage &amp; Hosting Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Cloud Hub home">
+        <span class="brand-icon" aria-hidden="true">&#9729;</span>
+        <span>Cloud Hub</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#object-storage">Object Storage</a></li>
+        <li><a href="#cloud-hosting">Cloud Hosting</a></li>
+        <li><a href="#secure-sharing">Secure Sharing</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-cloud hero-cloud-one" aria-hidden="true"></div>
+      <div class="hero-cloud hero-cloud-two" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Cloud Computing · Week 2</p>
+        <h1>Explore the Power of the Cloud</h1>
+        <p class="hero-copy">Discover how object storage keeps data accessible, cloud hosting puts websites online, and secure sharing gives you control over every file.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#object-storage">Start Exploring</a>
+          <a class="button button-secondary" href="#secure-sharing">Learn About Sharing</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="object-storage">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Store data at scale</p>
+          <h2>Object Storage vs. Traditional Hard Disks</h2>
+          <p>Object storage organizes data as individual objects, while a traditional disk uses a file-and-folder hierarchy.</p>
+        </div>
+
+        <div class="comparison-grid">
+          <article class="comparison-card">
+            <div class="card-icon" aria-hidden="true">&#9729;</div>
+            <h3>Object Storage</h3>
+            <p>Each file is stored as an object with its data, metadata, and a unique identifier. Objects live in a flat namespace and are commonly accessed through an HTTP-based API.</p>
+            <ul>
+              <li>Designed for large volumes of unstructured data</li>
+              <li>Metadata can describe content and access rules</li>
+              <li>Highly scalable without a folder hierarchy</li>
+            </ul>
+          </article>
+
+          <article class="comparison-card">
+            <div class="card-icon" aria-hidden="true">&#9635;</div>
+            <h3>Traditional Hard Disk</h3>
+            <p>A hard disk uses files and directories, with a filesystem that determines where data lives. It is ideal for a computer's operating system and frequently changing local files.</p>
+            <ul>
+              <li>Uses a hierarchical file and folder structure</li>
+              <li>Typically attached to a specific machine or server</li>
+              <li>Scaling may require more hardware or storage planning</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="subsection-heading">
+          <h3>Leading Object Storage Platforms</h3>
+          <p>These services provide durable, internet-accessible storage for images, backups, documents, and application data.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="feature-card">
+            <div class="provider-mark amazon" aria-hidden="true">S3</div>
+            <h3>Amazon S3</h3>
+            <p>Amazon Simple Storage Service uses buckets and objects for scalable cloud storage. It supports lifecycle rules, access controls, and many storage classes.</p>
+            <span class="tag">AWS</span>
+          </article>
+          <article class="feature-card">
+            <div class="provider-mark azure" aria-hidden="true">AZ</div>
+            <h3>Azure Blob Storage</h3>
+            <p>Microsoft Azure Blob Storage stores unstructured data as blobs and offers hot, cool, and archive tiers for different access patterns.</p>
+            <span class="tag">Microsoft Azure</span>
+          </article>
+          <article class="feature-card">
+            <div class="provider-mark google" aria-hidden="true">GCS</div>
+            <h3>Google Cloud Storage</h3>
+            <p>Google Cloud Storage provides object storage with buckets, uniform access controls, lifecycle management, and multiple storage classes.</p>
+            <span class="tag">Google Cloud</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="cloud-hosting">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Publish without a server</p>
+          <h2>Simple Cloud Hosting Platforms</h2>
+          <p>Static hosting services take HTML, CSS, and JavaScript and make a website available on the internet.</p>
+        </div>
+
+        <div class="hosting-grid">
+          <article class="hosting-card">
+            <span class="hosting-number">01</span>
+            <h3>GitHub Pages</h3>
+            <p>GitHub Pages hosts static sites directly from a repository. It is especially useful for portfolios, documentation, and class assignments.</p>
+            <p class="hosting-note">Best for: projects already stored in GitHub.</p>
+          </article>
+          <article class="hosting-card">
+            <span class="hosting-number">02</span>
+            <h3>Netlify</h3>
+            <p>Netlify connects to a repository and automates builds and deployment for static websites and modern front-end projects.</p>
+            <p class="hosting-note">Best for: continuous deployment and forms.</p>
+          </article>
+          <article class="hosting-card">
+            <span class="hosting-number">03</span>
+            <h3>Vercel</h3>
+            <p>Vercel provides hosting for static sites and front-end frameworks, with preview deployments for repository changes.</p>
+            <p class="hosting-note">Best for: front-end frameworks and previews.</p>
+          </article>
+        </div>
+
+        <div class="workflow">
+          <h3>A simple static hosting workflow</h3>
+          <div class="workflow-steps">
+            <div><span>1</span><p>Create your HTML and CSS files.</p></div>
+            <div><span>2</span><p>Push the project to a repository.</p></div>
+            <div><span>3</span><p>Enable hosting in the platform settings.</p></div>
+            <div><span>4</span><p>Open the generated public URL.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="secure-sharing">
+      <div class="container sharing-layout">
+        <div class="sharing-copy">
+          <p class="eyebrow">Share with confidence</p>
+          <h2>Cloud File Sharing &amp; View-Only Permissions</h2>
+          <p>Cloud sharing lets people access a file through a link or invitation without sending a separate copy. Permission settings decide what recipients can do.</p>
+          <p>View-only permission allows a recipient to open and read a file but prevents editing, downloading, or changing its sharing settings when the provider supports that restriction.</p>
+          <div class="permission-list">
+            <div><span aria-hidden="true">&#10003;</span><p><strong>Viewer:</strong> Can read the file without editing it.</p></div>
+            <div><span aria-hidden="true">&#10003;</span><p><strong>Commenter:</strong> Can add feedback where supported.</p></div>
+            <div><span aria-hidden="true">&#10003;</span><p><strong>Editor:</strong> Can modify the file and may manage content.</p></div>
+          </div>
+        </div>
+
+        <div class="sharing-panel" aria-label="Example of a secure sharing permission panel">
+          <div class="panel-top">
+            <span class="panel-icon" aria-hidden="true">&#128274;</span>
+            <div>
+              <h3>Share access</h3>
+              <p>Control who can see this file</p>
+            </div>
+          </div>
+          <div class="permission-row">
+            <span>Project notes.pdf</span>
+            <span class="permission-badge">View only</span>
+          </div>
+          <div class="permission-row">
+            <span>Anyone with the link</span>
+            <span class="permission-badge muted">Can view</span>
+          </div>
+          <div class="security-tip">
+            <strong>Security tip</strong>
+            <p>Use the minimum permission required, review link access regularly, and remove access when it is no longer needed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Developed by Chidvini Anoohya | Cloud Computing Internship – Week 2</p>
+      <a href="#home">Back to top &#8593;</a>
+    </div>
+  </footer>
+</body>
+</html>
